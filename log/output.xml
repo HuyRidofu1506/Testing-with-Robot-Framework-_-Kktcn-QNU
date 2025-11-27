@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.0 on win32)" generated="2025-11-27T02:27:11.748288" rpa="false" schemaversion="5">
+<suite id="s1" name="Topbar Weekly Sche Check Elements" source="D:\Code\Testing\RobotFramework\PythonProject\tests\topbar\topbar_3_weekly_sche\topbar_weekly_sche_check_elements.robot">
+<test id="s1-t1" name="Check Search Field" line="23">
+<kw name="Open Basic Browser With Chrome" owner="browser_config" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-27T02:27:12.444428" level="INFO">Opening browser 'chrome' to base url 'https://kktcn.qnu.edu.vn/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER_CHROME}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-27T02:27:12.443905" elapsed="9.145582"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-27T02:27:21.589881" elapsed="0.045901"/>
+</kw>
+<status status="PASS" start="2025-11-27T02:27:12.443198" elapsed="9.193045"/>
+</kw>
+<kw name="Check Weekly Schedule Button" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_WEEKLY_SCHEDULE}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-27T02:27:21.637423" elapsed="0.028744"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-27T02:27:21.667002" level="INFO">Clicking element '//div[@id='top1']//a[contains(text(),'Lịch tuần')]'.</msg>
+<arg>${BTN_WEEKLY_SCHEDULE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-27T02:27:21.666436" elapsed="3.099508"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>/module/lich-tuan</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2025-11-27T02:27:24.766361" elapsed="0.012493"/>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2025-11-27T02:27:24.787031" level="INFO">${current_url} = https://kktcn.qnu.edu.vn/module/lich-tuan</msg>
+<var>${current_url}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2025-11-27T02:27:24.779259" elapsed="0.007904"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>${URL_WEEKLY_SCHEDULE}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-27T02:27:24.787802" elapsed="0.000508"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-27T02:27:29.789079" level="INFO">Slept 5 seconds.</msg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-27T02:27:24.788503" elapsed="5.000887"/>
+</kw>
+<status status="PASS" start="2025-11-27T02:27:21.636563" elapsed="8.153179"/>
+</kw>
+<kw name="Check Field Search In Weekly Schedule" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${TXT_SEARCH_WEEKLY_SCHE}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-27T02:27:29.790876" elapsed="0.019481"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-27T02:27:29.811020" level="INFO">Typing text 'Tuần 28' into text field '//input[@id='exampleInputPassword1']'.</msg>
+<arg>${TXT_SEARCH_WEEKLY_SCHE}</arg>
+<arg>Tuần 28</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-27T02:27:29.810595" elapsed="0.099071"/>
+</kw>
+<status status="PASS" start="2025-11-27T02:27:29.790073" elapsed="0.119782"/>
+</kw>
+<kw name="Close Browser Web" owner="browser_config" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-27T02:27:29.911206" elapsed="2.240280"/>
+</kw>
+<status status="PASS" start="2025-11-27T02:27:29.910126" elapsed="2.242019"/>
+</kw>
+<msg time="2025-11-27T02:27:32.189360" level="INFO">Starting Browser process C:\Users\Huy\AppData\Local\Programs\Python\Python313\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:54187</msg>
+<status status="PASS" start="2025-11-27T02:27:12.442442" elapsed="19.709897"/>
+</test>
+<status status="PASS" start="2025-11-27T02:27:11.759299" elapsed="21.529892"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Topbar Weekly Sche Check Elements" id="s1" pass="1" fail="0" skip="0">Topbar Weekly Sche Check Elements</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

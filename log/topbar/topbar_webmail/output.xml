@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.0 on win32)" generated="2025-11-18T13:59:19.021924" rpa="false" schemaversion="5">
+<suite id="s1" name="Topbar Nagivation" source="D:\Code\Testing\RobotFramework\PythonProject\tests\topbar\topbar_nagivation.robot">
+<test id="s1-t1" name="Check Topbar Webmail Button" line="13">
+<kw name="Open Basic Browser With Chrome" owner="browser_config" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-18T13:59:19.283471" level="INFO">Opening browser 'chrome' to base url 'https://kktcn.qnu.edu.vn/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER_CHROME}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-18T13:59:19.283163" elapsed="6.035011"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-18T13:59:25.318685" elapsed="0.084589"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:19.282600" elapsed="6.121130"/>
+</kw>
+<kw name="Check Webmail Button" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_WEBMAIL}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-18T13:59:25.405610" elapsed="0.138176"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-18T13:59:25.545641" level="INFO">Clicking element '//ul[@class='menu ']//a[contains(text(),'Webmail')]'.</msg>
+<arg>${BTN_WEBMAIL}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-18T13:59:25.544585" elapsed="0.332611"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-18T13:59:30.879294" level="INFO">Slept 5 seconds.</msg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-18T13:59:25.878056" elapsed="5.001783"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:25.404418" elapsed="5.475855"/>
+</kw>
+<kw name="Close Browser Web" owner="browser_config" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-18T13:59:30.883759" elapsed="2.254033"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:30.882415" elapsed="2.255875"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:19.281872" elapsed="13.856637"/>
+</test>
+<test id="s1-t2" name="Check Topbar Sitemap Button" line="16">
+<kw name="Open Basic Browser With Chrome" owner="browser_config" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-18T13:59:33.141432" level="INFO">Opening browser 'chrome' to base url 'https://kktcn.qnu.edu.vn/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER_CHROME}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-18T13:59:33.140584" elapsed="6.398705"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-18T13:59:39.539924" elapsed="0.052468"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:33.140126" elapsed="6.452640"/>
+</kw>
+<kw name="Check Sitemap Button" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_SITEMAP}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-18T13:59:39.596090" elapsed="0.038189"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-18T13:59:39.635449" level="INFO">Clicking element '//a[@href='/module/sitemap?menuname=menu-trang-chu']'.</msg>
+<arg>${BTN_SITEMAP}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-18T13:59:39.634869" elapsed="2.492385"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>/module/sitemap?menuname=menu-trang-chu</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2025-11-18T13:59:42.127715" elapsed="0.015002"/>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2025-11-18T13:59:42.157170" level="INFO">${current_url} = https://kktcn.qnu.edu.vn/module/sitemap?menuname=menu-trang-chu</msg>
+<var>${current_url}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2025-11-18T13:59:42.143334" elapsed="0.014270"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>${URL_SITEMAP}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-18T13:59:42.158317" elapsed="0.000944"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-18T13:59:47.160796" level="INFO">Slept 5 seconds.</msg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-18T13:59:42.159830" elapsed="5.001411"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:39.594025" elapsed="7.567582"/>
+</kw>
+<kw name="Close Browser Web" owner="browser_config" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-18T13:59:47.163381" elapsed="2.251518"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:47.162382" elapsed="2.252871"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:33.139512" elapsed="16.275889"/>
+</test>
+<test id="s1-t3" name="Check Topbar Contact Button" line="19">
+<kw name="Open Basic Browser With Chrome" owner="browser_config" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-18T13:59:49.417908" level="INFO">Opening browser 'chrome' to base url 'https://kktcn.qnu.edu.vn/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER_CHROME}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-18T13:59:49.417465" elapsed="6.151725"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-18T13:59:55.569486" elapsed="0.064745"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:49.416895" elapsed="6.217871"/>
+</kw>
+<kw name="Check Contact Button" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_CONTACT}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-18T13:59:55.637399" elapsed="0.044862"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-18T13:59:55.683799" level="INFO">Clicking element '//ul[@class='menu ']//a[contains(text(),'Liên hệ')]'.</msg>
+<arg>${BTN_CONTACT}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-18T13:59:55.682955" elapsed="2.530266"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>/module/lien-he</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2025-11-18T13:59:58.213711" elapsed="0.019516"/>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2025-11-18T13:59:58.250983" level="INFO">${current_url} = https://kktcn.qnu.edu.vn/module/lien-he</msg>
+<var>${current_url}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2025-11-18T13:59:58.234089" elapsed="0.017146"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>${URL_CONTACT}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-18T13:59:58.251581" elapsed="0.001037"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-18T14:00:03.255872" level="INFO">Slept 5 seconds.</msg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-18T13:59:58.253554" elapsed="5.002872"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:55.636320" elapsed="7.620522"/>
+</kw>
+<kw name="Close Browser Web" owner="browser_config" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-18T14:00:03.259124" elapsed="2.210383"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:03.258108" elapsed="2.211703"/>
+</kw>
+<status status="PASS" start="2025-11-18T13:59:49.416137" elapsed="16.053802"/>
+</test>
+<test id="s1-t4" name="Check Topbar Weekly Schedule Button" line="22">
+<kw name="Open Basic Browser With Chrome" owner="browser_config" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:05.472078" level="INFO">Opening browser 'chrome' to base url 'https://kktcn.qnu.edu.vn/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER_CHROME}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-18T14:00:05.471640" elapsed="5.490430"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-18T14:00:10.962318" elapsed="0.046036"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:05.471102" elapsed="5.537571"/>
+</kw>
+<kw name="Check Weekly Schedule Button" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_WEEKLY_SCHEDULE}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-18T14:00:11.010027" elapsed="0.036035"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:11.047111" level="INFO">Clicking element '//div[@id='top1']//a[contains(text(),'Lịch tuần')]'.</msg>
+<arg>${BTN_WEEKLY_SCHEDULE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-18T14:00:11.046434" elapsed="0.500454"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>/module/lich-tuan</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2025-11-18T14:00:11.547553" elapsed="0.020283"/>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:11.577711" level="INFO">${current_url} = https://kktcn.qnu.edu.vn/module/lich-tuan</msg>
+<var>${current_url}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2025-11-18T14:00:11.568489" elapsed="0.009598"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>${URL_WEEKLY_SCHEDULE}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-18T14:00:11.578700" elapsed="0.000864"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-18T14:00:16.581274" level="INFO">Slept 5 seconds.</msg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-18T14:00:11.580001" elapsed="5.001847"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:11.009294" elapsed="5.573272"/>
+</kw>
+<kw name="Close Browser Web" owner="browser_config" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-18T14:00:16.588629" elapsed="2.264386"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:16.587573" elapsed="2.265750"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:05.470407" elapsed="13.383046"/>
+</test>
+<test id="s1-t5" name="Check Topbar Directory Button" line="25">
+<kw name="Open Basic Browser With Chrome" owner="browser_config" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:18.855668" level="INFO">Opening browser 'chrome' to base url 'https://kktcn.qnu.edu.vn/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER_CHROME}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-18T14:00:18.855238" elapsed="5.305837"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-18T14:00:24.161263" elapsed="0.039329"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:18.854692" elapsed="5.346213"/>
+</kw>
+<kw name="Check Directory Button" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_DIRECTORY}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-18T14:00:24.201563" elapsed="0.020157"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:24.222365" level="INFO">Clicking element '//div[@id='top1']//a[contains(text(),'Danh bạ')]'.</msg>
+<arg>${BTN_DIRECTORY}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-18T14:00:24.222019" elapsed="0.335719"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>https://qnu.edu.vn/vi/gioi-thieu-9/co-cau-to-chuc-4051</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2025-11-18T14:00:24.558027" elapsed="0.004957"/>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:24.572853" level="INFO">${current_url} = https://qnu.edu.vn/vi/gioi-thieu-9/co-cau-to-chuc-4051</msg>
+<var>${current_url}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2025-11-18T14:00:24.563267" elapsed="0.009761"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>${URL_DIRECTORY}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2025-11-18T14:00:24.573254" elapsed="0.000345"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-18T14:00:29.574636" level="INFO">Slept 5 seconds.</msg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-18T14:00:24.573756" elapsed="5.001946"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:24.201196" elapsed="5.374745"/>
+</kw>
+<kw name="Close Browser Web" owner="browser_config" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-18T14:00:29.576981" elapsed="2.239019"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:29.576340" elapsed="2.240133"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:18.853926" elapsed="12.962813"/>
+</test>
+<test id="s1-t6" name="Check Topbar Login Form Button" line="28">
+<kw name="Open Basic Browser With Chrome" owner="browser_config" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:31.820283" level="INFO">Opening browser 'chrome' to base url 'https://kktcn.qnu.edu.vn/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER_CHROME}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-18T14:00:31.819797" elapsed="5.474253"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-18T14:00:37.294322" elapsed="0.045952"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:31.819233" elapsed="5.521350"/>
+</kw>
+<kw name="Check Login Form Button" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_LOGIN_FORM}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-18T14:00:37.341974" elapsed="0.039979"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:37.382987" level="INFO">Clicking element '//ul[@class='menu ']//a[contains(text(),'Đăng nhập')]'.</msg>
+<arg>${BTN_LOGIN_FORM}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-18T14:00:37.382409" elapsed="0.544389"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-18T14:00:42.929068" level="INFO">Slept 5 seconds.</msg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-18T14:00:37.927387" elapsed="5.002089"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:48.591928" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-14.png"&gt;&lt;img src="selenium-screenshot-14.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-11-18T14:00:48.592909" level="FAIL">Location did not contain 'https://qnu.edu.vn/login.aspx' in 5 seconds.</msg>
+<arg>https://qnu.edu.vn/login.aspx</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="FAIL" start="2025-11-18T14:00:42.929857" elapsed="5.671415">Location did not contain 'https://qnu.edu.vn/login.aspx' in 5 seconds.</status>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<var>${current_url}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="NOT RUN" start="2025-11-18T14:00:48.602060" elapsed="0.000368"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>${URL_LOGIN_FORM}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="NOT RUN" start="2025-11-18T14:00:48.603076" elapsed="0.000318"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2025-11-18T14:00:48.603864" elapsed="0.000265"/>
+</kw>
+<status status="FAIL" start="2025-11-18T14:00:37.341000" elapsed="11.263621">Location did not contain 'https://qnu.edu.vn/login.aspx' in 5 seconds.</status>
+</kw>
+<kw name="Close Browser Web" owner="browser_config" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-18T14:00:48.606891" elapsed="2.450639"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:48.605503" elapsed="2.452336"/>
+</kw>
+<status status="FAIL" start="2025-11-18T14:00:31.818186" elapsed="19.239881">Location did not contain 'https://qnu.edu.vn/login.aspx' in 5 seconds.</status>
+</test>
+<test id="s1-t7" name="Check Topbar EOffice Button" line="31">
+<kw name="Open Basic Browser With Chrome" owner="browser_config" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:51.062317" level="INFO">Opening browser 'chrome' to base url 'https://kktcn.qnu.edu.vn/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>${BROWSER_CHROME}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-18T14:00:51.061459" elapsed="6.425087"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-18T14:00:57.487018" elapsed="0.081381"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:00:51.060433" elapsed="6.508186"/>
+</kw>
+<kw name="Check EOffice Button" owner="topbar_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_EOFFICE}</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-18T14:00:57.569312" elapsed="0.036514"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:00:57.606393" level="INFO">Clicking element '//div[@id='top1']//a[normalize-space()='Eoffice']'.</msg>
+<arg>${BTN_EOFFICE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-18T14:00:57.606075" elapsed="0.284327"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-11-18T14:01:02.999281" level="INFO">Slept 5 seconds.</msg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-11-18T14:00:57.890887" elapsed="5.170331"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<msg time="2025-11-18T14:01:08.584526" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-15.png"&gt;&lt;img src="selenium-screenshot-15.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-11-18T14:01:08.585197" level="FAIL">Location did not contain 'https://eoffice.qnu.edu.vn/login' in 5 seconds.</msg>
+<arg>https://eoffice.qnu.edu.vn/login</arg>
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="FAIL" start="2025-11-18T14:01:03.061971" elapsed="5.527569">Location did not contain 'https://eoffice.qnu.edu.vn/login' in 5 seconds.</status>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<var>${current_url}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="NOT RUN" start="2025-11-18T14:01:08.590349" elapsed="0.000346"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${current_url}</arg>
+<arg>${URL_EOFFICE}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="NOT RUN" start="2025-11-18T14:01:08.591161" elapsed="0.000297"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>${DEFAULT_TIMEOUT}</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2025-11-18T14:01:08.591871" elapsed="0.000244"/>
+</kw>
+<status status="FAIL" start="2025-11-18T14:00:57.568923" elapsed="11.023695">Location did not contain 'https://eoffice.qnu.edu.vn/login' in 5 seconds.</status>
+</kw>
+<kw name="Close Browser Web" owner="browser_config" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2025-11-18T14:01:08.594509" elapsed="2.279127"/>
+</kw>
+<status status="PASS" start="2025-11-18T14:01:08.593500" elapsed="2.280533"/>
+</kw>
+<status status="FAIL" start="2025-11-18T14:00:51.059224" elapsed="19.814978">Location did not contain 'https://eoffice.qnu.edu.vn/login' in 5 seconds.</status>
+</test>
+<status status="FAIL" start="2025-11-18T13:59:19.035556" elapsed="111.839720"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="2" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Topbar Nagivation" id="s1" pass="5" fail="2" skip="0">Topbar Nagivation</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
